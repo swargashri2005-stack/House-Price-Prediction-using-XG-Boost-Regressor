@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+# Notebooks
+.ipynb_checkpoints/
+# Environments and secrets
+.venv/
+venv/
+.env
+# Temporary and OS files
+*.tmp
+*.log
+*~
+.DS_Store
+Thumbs.db
+# Data is supplied by the user (see README)
+dataset/*
+!dataset/.gitkeep
+# Project ZIP, if copied into the folder
+*.zip
