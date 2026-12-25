@@ -39,7 +39,7 @@ XGBoost builds shallow trees **one after another**. Each new tree uses the gradi
 ## Dataset
 `kc_house_data.csv`: 21,613 sales, 21 columns, 2 May 2014 to 27 May 2015. Prices are in **US dollars**. It has no missing values or exact duplicate rows, but 177 rows are repeat sales of an earlier `id`.
 
-The CSV is not committed. Download it from a source you are permitted to use (it is widely shared as "House Sales in King County, USA"), check its terms, and place it at `dataset/kc_house_data.csv`.
+The CSV is not committed. Download it from a source you are permitted to use (it is widely shared as "House Sales in King County, USA"), check its terms, and place it at `kc_house_data.csv`.
 
 ## Feature Descriptions
 | Column | Description |
